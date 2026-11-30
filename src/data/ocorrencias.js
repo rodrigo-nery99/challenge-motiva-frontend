@@ -1,0 +1,78 @@
+// Ocorrências de exemplo para a primeira abertura da plataforma.
+// Cada uma é "carimbada" com o trechoId do trecho a que pertence.
+const ocorrencias = [
+  {
+    id: "o1",
+    trechoId: "t1",
+    tipo: "Vegetação",
+    descricao: "Vegetação alta no acostamento sentido interior, km 42.",
+    gravidade: "Média",
+    status: "Em atendimento",
+    data: "2026-11-20T08:15:00",
+  },
+  {
+    id: "o2",
+    trechoId: "t1",
+    tipo: "Sinalização",
+    descricao: "Tachas refletivas soltas na faixa 1, km 44.",
+    gravidade: "Baixa",
+    status: "Aberta",
+    data: "2026-11-24T10:30:00",
+  },
+  {
+    id: "o3",
+    trechoId: "t2",
+    tipo: "Vegetação",
+    descricao: "Roçada do canteiro central concluída, km 48.",
+    gravidade: "Baixa",
+    status: "Resolvida",
+    data: "2026-11-18T14:00:00",
+  },
+  {
+    id: "o4",
+    trechoId: "t3",
+    tipo: "Buraco",
+    descricao: "Buraco na faixa 2 sentido capital, km 55.",
+    gravidade: "Alta",
+    status: "Em atendimento",
+    data: "2026-11-22T14:05:00",
+  },
+  {
+    id: "o5",
+    trechoId: "t3",
+    tipo: "Buraco",
+    descricao: "Afundamento do asfalto junto ao acostamento, km 56.",
+    gravidade: "Alta",
+    status: "Aberta",
+    data: "2026-11-25T09:40:00",
+  },
+  {
+    id: "o6",
+    trechoId: "t3",
+    tipo: "Outro",
+    descricao: "Defensa metálica danificada após colisão, km 53.",
+    gravidade: "Alta",
+    status: "Aberta",
+    data: "2026-11-27T17:20:00",
+  },
+  {
+    id: "o7",
+    trechoId: "t3",
+    tipo: "Vegetação",
+    descricao: "Galhos de árvore avançando sobre a faixa 1, km 57.",
+    gravidade: "Média",
+    status: "Aberta",
+    data: "2026-11-28T07:50:00",
+  },
+  {
+    id: "o8",
+    trechoId: "t4",
+    tipo: "Sinalização",
+    descricao: "Placa de velocidade danificada no km 61 sentido interior.",
+    gravidade: "Média",
+    status: "Aberta",
+    data: "2026-11-26T07:50:00",
+  },
+];
+
+export default ocorrencias;
