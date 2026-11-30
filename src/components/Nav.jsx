@@ -1,10 +1,11 @@
 const abas = [
   { id: "inicio", rotulo: "Início" },
-  { id: "consultas", rotulo: "Consultas" },
-  { id: "interacoes", rotulo: "Interações" },  
+  { id: "trechos", rotulo: "Trechos" },
+  { id: "ocorrencias", rotulo: "Ocorrências" },
+  { id: "painel", rotulo: "Painel" },
 ];
 
-function Nav ({ telaAtual, onTrocarTela }) {
+function Nav({ telaAtual, onTrocarTela }) {
   return (
     <nav className="nav">
       {abas.map((aba) => (
@@ -14,9 +15,10 @@ function Nav ({ telaAtual, onTrocarTela }) {
           onClick={() => onTrocarTela(aba.id)}
         >
           {aba.rotulo}
-        </button>     
-      ))}  
+        </button>
+      ))}
     </nav>
-  );  
+  );
 }
+
 export default Nav;
